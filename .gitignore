@@ -1,0 +1,14 @@
+# No incluir datos sensibles
+*.env
+.env.*
+secrets.*
+*_token*
+*_key*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+*.swp
